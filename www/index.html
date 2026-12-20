@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Frontline 1936</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+<header id="hud">
+  <div class="date"><b>1 January 1936</b><span>Frontline</span></div>
+  <nav id="modes">
+    <button data-m="political" class="on">Political</button>
+    <button data-m="supply">Supply</button>
+  </nav>
+</header>
+<aside id="sheet" hidden>
+  <div class="top"><h2 id="pname"></h2><button id="close" aria-label="Close">×</button></div>
+  <div class="owner"><i id="sw"></i><span id="oname"></span></div>
+  <dl>
+    <dt>Kind</dt><dd id="ptype"></dd>
+    <dt>Neighbours</dt><dd id="pdeg"></dd>
+    <dt>Supply</dt><dd id="psup"></dd>
+  </dl>
+</aside>
+<div id="boot"><p id="status">Loading map</p></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

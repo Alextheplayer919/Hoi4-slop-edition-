@@ -1,0 +1,12 @@
+{
+  "name": "frontline-1936",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
