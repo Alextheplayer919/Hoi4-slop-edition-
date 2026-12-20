@@ -1,0 +1,7 @@
+node_modules/
+android/
+ne/
+www/pkg/
+www/data/
+__pycache__/
+sim/target/
